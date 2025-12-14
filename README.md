@@ -3,6 +3,8 @@
 **Atmospheire AI** is an advanced AI-powered weather forecasting application built using **Google Gemini APIs** and modern frontend tools. It goes beyond traditional weather apps by combining real‑time weather data with **AI‑generated insights, forecasts, and lifestyle suggestions**, all wrapped in a clean, modern UI.
 
 ---
+<img width="1908" height="853" alt="Atmospheire" src="https://github.com/user-attachments/assets/1ee6e24a-b9ea-4c4b-bbbd-8ce34bcbb00a" />
+
 
 ## 🚀 Features
 
@@ -94,6 +96,9 @@ npm run dev
 Open `http://localhost:5173` in your browser.
 
 ---
+
+
+
 
 ## 🧠 AI Integration Details
 
