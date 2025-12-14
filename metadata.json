@@ -1,0 +1,7 @@
+{
+  "name": "Atmospheire AI",
+  "description": "An advanced AI-powered weather forecasting application that uses Gemini 2.5 Flash with Google Search Grounding to provide real-time weather data, forecasts, and intelligent lifestyle suggestions.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
